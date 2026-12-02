@@ -19,3 +19,6 @@ DETAIL DRIVE — вебсайт для представлення послуг �
 ## Публікація
 Сайт розміщений за допомогою GitHub Pages.
 
+## Посилання на сайт
+
+https://ostapsoroka957.github.io/detail-drive/
